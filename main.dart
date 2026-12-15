@@ -261,7 +261,7 @@ class _CalcPageState extends State<CalcPage> {
                   ),
                 ),
               ),
-            if (valid) ...[
+            if (r != null && valid) ...[
               Card(
                 elevation: 2,
                 child: Padding(
